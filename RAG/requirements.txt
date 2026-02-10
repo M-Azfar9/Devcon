@@ -1,0 +1,12 @@
+Django>=5.0
+djangorestframework>=3.14
+langchain
+langchain-community
+langchain-huggingface
+langchain-google-genai
+faiss-cpu
+rank_bm25
+python-dotenv
+numpy
+drf-spectacular
+redis
